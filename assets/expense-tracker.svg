@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" role="img" aria-label="Expense Tracker logo">
+  <rect width="320" height="170" fill="#ffffff"/>
+  <g transform="translate(88, 28)">
+    <!-- Wallet / card body -->
+    <rect x="0" y="14" width="112" height="82" rx="14" fill="#0f172a"/>
+    <rect x="0" y="30" width="112" height="14" fill="#1e293b"/>
+    <!-- Expense bar chart inside card -->
+    <rect x="16" y="64" width="12" height="18" rx="3" fill="#60a5fa"/>
+    <rect x="34" y="54" width="12" height="28" rx="3" fill="#4ade80"/>
+    <rect x="52" y="60" width="12" height="22" rx="3" fill="#60a5fa"/>
+    <rect x="70" y="48" width="12" height="34" rx="3" fill="#4ade80"/>
+    <!-- CI/CD Passing Checkmark Badge -->
+    <circle cx="108" cy="24" r="22" fill="#22c55e" stroke="#ffffff" stroke-width="5"/>
+    <path d="M98 24.5 L105 31.5 L119 17.5" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="160" y="150" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" letter-spacing="0.5" fill="#0f172a">Expense Tracker</text>
+</svg>
